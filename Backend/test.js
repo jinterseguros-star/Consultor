@@ -1,1 +1,1 @@
-console.log("sqlserver://api_consultor:4p1Api963@100.111.181.13?database=consultor&encrypt=false&trustServerCertificate=true")
+console.log("sqlserver://api_consultor:4p1Api963@192.168.7.101?database=consultor&encrypt=false&trustServerCertificate=true")

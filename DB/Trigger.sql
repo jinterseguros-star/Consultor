@@ -28,8 +28,8 @@ Update tempPoliza set fechaRegistro=(Select MAX(fechaRegistro) From Poliza), per
 
 
 
-select top 1 * from Poliza Where codigo='10002618' Order by fechaInicio desc
-select  * from tempPoliza Where codigo='10002618' Order by fechaInicio desc
+--select top 1 * from Poliza Where codigo='10002618' Order by fechaInicio desc
+--select  * from tempPoliza Where codigo='10002618' Order by fechaInicio desc
 
 
 /*** Actualizar Temp poliza_id ***/
@@ -54,8 +54,8 @@ Select DISTINCT  P.id_Persona,T.poliza_id
 From tempPoliza T Inner Join Persona P on TRIM(T.dni)=TRIM(P.dni)
 
 /*** ObjetoAsegurado ***/
-INSERT INTO ObjetoAsegurado ([descripcion],[poliza_id])
-Select DISTINCT TRIM(descripcion_Objeto),poliza_id From tempPoliza
+INSERT INTO ObjetoAsegurado ([descripcion],[poliza_id],dni)
+Select DISTINCT TRIM(descripcion_Objeto),poliza_id,dni From tempPoliza
 
 --6001
 --13 788

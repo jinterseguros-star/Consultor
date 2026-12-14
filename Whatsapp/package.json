@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-bot-gebroker",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp que consulta el backend de Consultor (solo lectura)",
+  "type": "module",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "baileys": "^7.2.2",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

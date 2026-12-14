@@ -3,14 +3,14 @@ import { config } from "./config.js";
 
 export const MENU =
   "*Menú GeBroker*\n" +
-  "1. Buscar pólizas por placa\n" +
+  "1. Buscar pólizas\n" +
   "2. Ver números de una compañía\n" +
   `0. Cerrar sesión (o escribe *${config.palabraSalir}*)`;
 
 export const textos = {
   sesionIniciada: "✅ Sesión iniciada.\n\n" + MENU,
-  pedirPlaca: "Escribe la placa (o el texto) a buscar:",
-  placaCorta: "Escribe al menos 3 caracteres de la placa (o el texto) a buscar:",
+  pedirPlaca: "Escribe la placa o el nombre a buscar:",
+  placaCorta: "Escribe al menos 3 caracteres de la placa o el nombre a buscar:",
   pedirCompania: "Escribe el número (ID) de la compañía:",
   companiaInvalida: "El ID de la compañía debe ser un número. Inténtalo de nuevo:",
   opcionInvalida: "No entendí esa opción.\n\n" + MENU,

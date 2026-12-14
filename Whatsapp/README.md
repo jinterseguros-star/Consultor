@@ -19,7 +19,7 @@ y no escribe en la base de datos: solo llama a lo que el backend ya ofrece.
 
 ## Menú (solo funciones que ya existen en el backend)
 
-- 1. Consultar pólizas por placa u otro texto (`GET /polizas/buscar?texto=...`)
+- 1. Buscar pólizas por placa, nombre u otro texto (`GET /polizas/buscar?texto=...`)
 - 2. Ver números de una compañía (`GET /polizas/numero?compania_id=...`)
 - 0. Cerrar sesión
 

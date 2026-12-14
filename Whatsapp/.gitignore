@@ -1,0 +1,4 @@
+node_modules
+.env
+# Sesión de WhatsApp: es como una contraseña, nunca se sube
+auth_info/

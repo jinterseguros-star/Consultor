@@ -18,9 +18,9 @@ INNER JOIN Cobertura C
 
 /*** Poliza ***/
 INSERT INTO [dbo].[Poliza]
-([codigo],[descripcion],[fechaRegistro],[fechaInicio],[fechaFin],[estado],[personaRegistra],[compañia_id],[origen_id],[cobertura_id])
+([codigo],[descripcion],[fechaRegistro],[fechaInicio],[fechaFin],[estado],[personaRegistra],[compañia_id],[origen_id],[cobertura_id],[empresa_id])
 Select DISTINCT 
-T.codigo,T.descripcion,Getdate() as 'fechaRegistro',T.fechaInicio,T.fechaFin,1 as 'estado',1 as 'personaRegistra',T.compañia_id,T.origen_id,T.cobertura_id
+T.codigo,T.descripcion,Getdate() as 'fechaRegistro',T.fechaInicio,T.fechaFin,1 as 'estado',1 as 'personaRegistra',T.compañia_id,T.origen_id,T.cobertura_id,T.empresa_id
 From [tempPoliza] T
 
 /*** primer cambio de fecha registro ***/
